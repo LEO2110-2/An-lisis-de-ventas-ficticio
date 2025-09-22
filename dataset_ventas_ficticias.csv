@@ -1,0 +1,201 @@
+ID_Venta,Fecha_Venta,Producto,Categoría,Cliente,Región,Canal,Precio_Unitario,Cantidad,Ingreso_Total,Descuento,Costo_Unitario
+1001,2024-02-27,Zapatos Nike,Calzado,Carlos Rivas,Sur,Online,120,2,240,0,65
+1002,2024-01-09,Sandalias,Calzado,Laura Gómez,Oeste,Tienda,30,1,30,0,12
+1003,2024-05-23,Laptop HP,Electrónica,María Torres,Oeste,Online,600,2,1180,20,450
+1004,2024-01-02,Pantalón Jean,Ropa,María Torres,Este,Tienda,40,2,65,15,20
+1005,2024-03-27,Reloj Inteligente,Electrónica,Luis Mendoza,Centro,Online,150,1,150,0,90
+1006,2024-06-03,Pantalón Jean,Ropa,Laura Gómez,Sur,Tienda,40,3,120,0,20
+1007,2024-05-21,Balón de fútbol,Deportes,Laura Gómez,Este,Online,35,3,85,20,15
+1008,2024-06-18,Reloj Inteligente,Electrónica,María Torres,Norte,Online,150,2,290,10,90
+1009,2024-03-12,Zapatos Nike,Calzado,María Torres,Norte,Tienda,120,4,470,10,65
+1010,2024-06-20,Camiseta Roja,Ropa,Sofía López,Sur,Online,25,3,75,0,10
+1011,2024-04-07,Camiseta Roja,Ropa,María Torres,Centro,Tienda,25,3,55,20,10
+1012,2024-01-09,Laptop HP,Electrónica,Sofía López,Norte,Online,600,3,1785,15,450
+1013,2024-02-24,Bicicleta,Deportes,Laura Gómez,Centro,Tienda,300,4,1185,15,200
+1014,2024-03-04,Balón de fútbol,Deportes,Andrés Pérez,Sur,Online,35,5,155,20,15
+1015,2024-04-02,Bicicleta,Deportes,José Martínez,Oeste,Tienda,300,2,595,5,200
+1016,2024-01-29,Sandalias,Calzado,Diana Ramírez,Norte,Online,30,2,55,5,12
+1017,2024-06-01,Pantalón Jean,Ropa,Laura Gómez,Este,Tienda,40,4,140,20,20
+1018,2024-06-13,Bicicleta,Deportes,Carlos Rivas,Norte,Tienda,300,3,900,0,200
+1019,2024-01-01,Bicicleta,Deportes,José Martínez,Centro,Tienda,300,3,880,20,200
+1020,2024-02-09,Camiseta Roja,Ropa,Laura Gómez,Sur,Online,25,3,70,5,10
+1021,2024-05-05,Sandalias,Calzado,Carlos Rivas,Oeste,Tienda,30,1,30,0,12
+1022,2024-03-02,Reloj Inteligente,Electrónica,Luis Mendoza,Centro,Online,150,5,750,0,90
+1023,2024-02-02,Zapatos Nike,Calzado,Diana Ramírez,Norte,Online,120,4,460,20,65
+1024,2024-02-24,Camiseta Roja,Ropa,Luis Mendoza,Oeste,Tienda,25,5,120,5,10
+1025,2024-05-12,Bicicleta,Deportes,José Martínez,Sur,Tienda,300,4,1200,0,200
+1026,2024-01-06,Laptop HP,Electrónica,María Torres,Norte,Tienda,600,5,2980,20,450
+1027,2024-06-10,Laptop HP,Electrónica,María Torres,Norte,Online,600,1,595,5,450
+1028,2024-05-11,Zapatos Nike,Calzado,Carlos Rivas,Sur,Online,120,2,230,10,65
+1029,2024-05-26,Balón de fútbol,Deportes,María Torres,Oeste,Online,35,5,160,15,15
+1030,2024-01-25,Laptop HP,Electrónica,Diana Ramírez,Este,Online,600,1,585,15,450
+1031,2024-01-14,Reloj Inteligente,Electrónica,José Martínez,Este,Tienda,150,1,150,0,90
+1032,2024-02-19,Pantalón Jean,Ropa,Sofía López,Norte,Online,40,2,60,20,20
+1033,2024-03-12,Balón de fútbol,Deportes,Andrés Pérez,Este,Online,35,4,135,5,15
+1034,2024-01-13,Zapatos Nike,Calzado,Diana Ramírez,Oeste,Online,120,5,600,0,65
+1035,2024-05-04,Zapatos Nike,Calzado,María Torres,Centro,Tienda,120,4,475,5,65
+1036,2024-01-01,Pantalón Jean,Ropa,Carlos Rivas,Centro,Tienda,40,4,150,10,20
+1037,2024-02-09,Balón de fútbol,Deportes,Luis Mendoza,Este,Tienda,35,2,60,10,15
+1038,2024-03-21,Laptop HP,Electrónica,Carlos Rivas,Oeste,Online,600,1,600,0,450
+1039,2024-02-17,Balón de fútbol,Deportes,Andrés Pérez,Norte,Online,35,1,15,20,15
+1040,2024-05-25,Zapatos Nike,Calzado,María Torres,Este,Online,120,2,220,20,65
+1041,2024-03-07,Audífonos,Electrónica,Laura Gómez,Este,Tienda,50,2,90,10,30
+1042,2024-06-20,Laptop HP,Electrónica,Luis Mendoza,Este,Online,600,3,1785,15,450
+1043,2024-06-08,Reloj Inteligente,Electrónica,Laura Gómez,Norte,Tienda,150,5,750,0,90
+1044,2024-02-03,Zapatos Nike,Calzado,María Torres,Oeste,Tienda,120,3,360,0,65
+1045,2024-04-22,Laptop HP,Electrónica,Sofía López,Sur,Online,600,5,2990,10,450
+1046,2024-06-18,Sandalias,Calzado,Carlos Rivas,Oeste,Tienda,30,1,25,5,12
+1047,2024-03-10,Bicicleta,Deportes,Laura Gómez,Norte,Online,300,3,880,20,200
+1048,2024-05-09,Laptop HP,Electrónica,Sofía López,Centro,Tienda,600,4,2390,10,450
+1049,2024-01-12,Audífonos,Electrónica,Laura Gómez,Este,Tienda,50,1,40,10,30
+1050,2024-05-21,Camiseta Roja,Ropa,Luis Mendoza,Centro,Tienda,25,4,80,20,10
+1051,2024-05-19,Audífonos,Electrónica,Laura Gómez,Norte,Online,50,1,40,10,30
+1052,2024-01-11,Sandalias,Calzado,Andrés Pérez,Este,Online,30,3,80,10,12
+1053,2024-06-19,Audífonos,Electrónica,Sofía López,Centro,Online,50,1,40,10,30
+1054,2024-03-01,Sandalias,Calzado,José Martínez,Oeste,Online,30,2,55,5,12
+1055,2024-04-15,Pantalón Jean,Ropa,Carlos Rivas,Centro,Tienda,40,2,70,10,20
+1056,2024-04-30,Camiseta Roja,Ropa,Laura Gómez,Este,Online,25,2,45,5,10
+1057,2024-02-27,Balón de fútbol,Deportes,Sofía López,Sur,Online,35,1,30,5,15
+1058,2024-03-12,Pantalón Jean,Ropa,Sofía López,Sur,Online,40,3,100,20,20
+1059,2024-03-07,Pantalón Jean,Ropa,Sofía López,Norte,Online,40,2,60,20,20
+1060,2024-03-29,Bicicleta,Deportes,Carlos Rivas,Norte,Tienda,300,3,885,15,200
+1061,2024-03-06,Sandalias,Calzado,Laura Gómez,Este,Online,30,1,15,15,12
+1062,2024-01-18,Audífonos,Electrónica,María Torres,Sur,Tienda,50,3,130,20,30
+1063,2024-06-19,Reloj Inteligente,Electrónica,Laura Gómez,Sur,Tienda,150,4,590,10,90
+1064,2024-02-19,Pantalón Jean,Ropa,Luis Mendoza,Oeste,Online,40,4,145,15,20
+1065,2024-03-18,Camiseta Roja,Ropa,Luis Mendoza,Este,Online,25,3,70,5,10
+1066,2024-04-23,Pantalón Jean,Ropa,Sofía López,Este,Tienda,40,2,60,20,20
+1067,2024-05-11,Balón de fútbol,Deportes,Andrés Pérez,Norte,Tienda,35,5,165,10,15
+1068,2024-02-20,Zapatos Nike,Calzado,María Torres,Sur,Online,120,2,240,0,65
+1069,2024-04-26,Audífonos,Electrónica,María Torres,Este,Online,50,4,180,20,30
+1070,2024-03-03,Laptop HP,Electrónica,José Martínez,Este,Tienda,600,2,1200,0,450
+1071,2024-06-27,Zapatos Nike,Calzado,José Martínez,Centro,Online,120,5,585,15,65
+1072,2024-02-04,Audífonos,Electrónica,María Torres,Norte,Tienda,50,4,180,20,30
+1073,2024-05-20,Sandalias,Calzado,Sofía López,Este,Tienda,30,4,115,5,12
+1074,2024-06-12,Balón de fútbol,Deportes,Diana Ramírez,Sur,Online,35,3,85,20,15
+1075,2024-01-20,Balón de fútbol,Deportes,María Torres,Sur,Tienda,35,3,100,5,15
+1076,2024-02-05,Bicicleta,Deportes,Sofía López,Sur,Online,300,2,595,5,200
+1077,2024-04-16,Pantalón Jean,Ropa,Andrés Pérez,Centro,Online,40,4,150,10,20
+1078,2024-02-22,Sandalias,Calzado,Diana Ramírez,Este,Online,30,4,105,15,12
+1079,2024-03-31,Audífonos,Electrónica,José Martínez,Este,Online,50,3,135,15,30
+1080,2024-03-10,Pantalón Jean,Ropa,María Torres,Este,Online,40,4,145,15,20
+1081,2024-02-12,Audífonos,Electrónica,José Martínez,Sur,Tienda,50,4,195,5,30
+1082,2024-01-22,Sandalias,Calzado,Carlos Rivas,Este,Online,30,4,115,5,12
+1083,2024-04-07,Balón de fútbol,Deportes,Andrés Pérez,Norte,Tienda,35,3,100,5,15
+1084,2024-03-12,Balón de fútbol,Deportes,Sofía López,Sur,Tienda,35,4,130,10,15
+1085,2024-03-30,Zapatos Nike,Calzado,Diana Ramírez,Norte,Online,120,2,240,0,65
+1086,2024-01-06,Audífonos,Electrónica,Carlos Rivas,Centro,Online,50,5,245,5,30
+1087,2024-05-24,Laptop HP,Electrónica,Andrés Pérez,Este,Online,600,2,1185,15,450
+1088,2024-02-11,Bicicleta,Deportes,Sofía López,Centro,Online,300,3,900,0,200
+1089,2024-04-11,Audífonos,Electrónica,Luis Mendoza,Oeste,Tienda,50,2,100,0,30
+1090,2024-05-24,Laptop HP,Electrónica,Laura Gómez,Sur,Online,600,1,590,10,450
+1091,2024-05-09,Sandalias,Calzado,José Martínez,Sur,Online,30,3,90,0,12
+1092,2024-04-02,Pantalón Jean,Ropa,Diana Ramírez,Norte,Tienda,40,4,155,5,20
+1093,2024-06-06,Pantalón Jean,Ropa,Andrés Pérez,Oeste,Tienda,40,5,185,15,20
+1094,2024-03-23,Balón de fútbol,Deportes,José Martínez,Oeste,Tienda,35,2,70,0,15
+1095,2024-05-25,Bicicleta,Deportes,Diana Ramírez,Centro,Tienda,300,5,1485,15,200
+1096,2024-02-16,Reloj Inteligente,Electrónica,Carlos Rivas,Este,Tienda,150,4,595,5,90
+1097,2024-06-01,Reloj Inteligente,Electrónica,Luis Mendoza,Sur,Tienda,150,3,430,20,90
+1098,2024-04-14,Audífonos,Electrónica,María Torres,Norte,Online,50,4,180,20,30
+1099,2024-01-05,Laptop HP,Electrónica,Diana Ramírez,Este,Tienda,600,1,590,10,450
+1100,2024-06-18,Laptop HP,Electrónica,José Martínez,Centro,Tienda,600,5,2990,10,450
+1101,2024-03-31,Balón de fútbol,Deportes,Sofía López,Este,Tienda,35,4,130,10,15
+1102,2024-02-19,Bicicleta,Deportes,Luis Mendoza,Centro,Online,300,3,900,0,200
+1103,2024-05-03,Sandalias,Calzado,Andrés Pérez,Centro,Online,30,3,70,20,12
+1104,2024-03-16,Sandalias,Calzado,Luis Mendoza,Norte,Online,30,2,50,10,12
+1105,2024-03-11,Camiseta Roja,Ropa,Luis Mendoza,Norte,Online,25,1,25,0,10
+1106,2024-01-27,Sandalias,Calzado,Luis Mendoza,Centro,Tienda,30,1,10,20,12
+1107,2024-03-28,Bicicleta,Deportes,Diana Ramírez,Este,Tienda,300,2,600,0,200
+1108,2024-04-12,Bicicleta,Deportes,Diana Ramírez,Norte,Online,300,4,1200,0,200
+1109,2024-01-22,Audífonos,Electrónica,Andrés Pérez,Centro,Tienda,50,2,100,0,30
+1110,2024-05-13,Sandalias,Calzado,José Martínez,Oeste,Online,30,4,105,15,12
+1111,2024-03-19,Balón de fútbol,Deportes,Luis Mendoza,Oeste,Tienda,35,5,155,20,15
+1112,2024-03-08,Audífonos,Electrónica,Laura Gómez,Centro,Online,50,1,45,5,30
+1113,2024-02-10,Laptop HP,Electrónica,Andrés Pérez,Oeste,Online,600,1,585,15,450
+1114,2024-02-29,Balón de fútbol,Deportes,Diana Ramírez,Sur,Online,35,3,95,10,15
+1115,2024-06-09,Balón de fútbol,Deportes,Laura Gómez,Centro,Tienda,35,5,170,5,15
+1116,2024-06-14,Pantalón Jean,Ropa,Laura Gómez,Oeste,Online,40,2,70,10,20
+1117,2024-03-19,Camiseta Roja,Ropa,Laura Gómez,Norte,Online,25,5,105,20,10
+1118,2024-06-25,Bicicleta,Deportes,Diana Ramírez,Norte,Tienda,300,3,885,15,200
+1119,2024-06-02,Bicicleta,Deportes,Diana Ramírez,Este,Online,300,1,285,15,200
+1120,2024-02-28,Reloj Inteligente,Electrónica,Luis Mendoza,Norte,Online,150,5,730,20,90
+1121,2024-02-14,Audífonos,Electrónica,Luis Mendoza,Oeste,Online,50,4,180,20,30
+1122,2024-06-11,Balón de fútbol,Deportes,Luis Mendoza,Centro,Tienda,35,4,140,0,15
+1123,2024-03-23,Balón de fútbol,Deportes,Sofía López,Este,Tienda,35,1,30,5,15
+1124,2024-06-18,Reloj Inteligente,Electrónica,José Martínez,Este,Tienda,150,4,580,20,90
+1125,2024-03-05,Audífonos,Electrónica,Diana Ramírez,Norte,Tienda,50,3,150,0,30
+1126,2024-04-15,Pantalón Jean,Ropa,Carlos Rivas,Oeste,Tienda,40,1,35,5,20
+1127,2024-06-09,Sandalias,Calzado,Sofía López,Oeste,Tienda,30,4,120,0,12
+1128,2024-03-14,Laptop HP,Electrónica,Luis Mendoza,Oeste,Online,600,4,2385,15,450
+1129,2024-02-10,Zapatos Nike,Calzado,Carlos Rivas,Oeste,Online,120,3,340,20,65
+1130,2024-01-30,Audífonos,Electrónica,José Martínez,Norte,Online,50,4,200,0,30
+1131,2024-04-16,Camiseta Roja,Ropa,Diana Ramírez,Sur,Tienda,25,4,85,15,10
+1132,2024-04-08,Laptop HP,Electrónica,Diana Ramírez,Oeste,Online,600,2,1180,20,450
+1133,2024-04-16,Sandalias,Calzado,Andrés Pérez,Norte,Tienda,30,3,70,20,12
+1134,2024-05-30,Bicicleta,Deportes,Carlos Rivas,Sur,Tienda,300,5,1485,15,200
+1135,2024-03-29,Camiseta Roja,Ropa,Diana Ramírez,Oeste,Tienda,25,3,55,20,10
+1136,2024-02-18,Sandalias,Calzado,José Martínez,Este,Tienda,30,2,40,20,12
+1137,2024-03-22,Pantalón Jean,Ropa,María Torres,Este,Online,40,4,145,15,20
+1138,2024-02-02,Pantalón Jean,Ropa,Andrés Pérez,Este,Online,40,5,180,20,20
+1139,2024-05-14,Reloj Inteligente,Electrónica,Laura Gómez,Este,Online,150,4,600,0,90
+1140,2024-04-30,Camiseta Roja,Ropa,José Martínez,Centro,Online,25,3,65,10,10
+1141,2024-03-22,Pantalón Jean,Ropa,Laura Gómez,Sur,Tienda,40,4,140,20,20
+1142,2024-02-28,Audífonos,Electrónica,Laura Gómez,Centro,Tienda,50,1,35,15,30
+1143,2024-06-26,Zapatos Nike,Calzado,Laura Gómez,Este,Online,120,3,360,0,65
+1144,2024-04-01,Audífonos,Electrónica,Sofía López,Norte,Tienda,50,3,135,15,30
+1145,2024-05-24,Camiseta Roja,Ropa,María Torres,Oeste,Tienda,25,2,45,5,10
+1146,2024-06-07,Camiseta Roja,Ropa,Laura Gómez,Oeste,Tienda,25,2,35,15,10
+1147,2024-04-27,Camiseta Roja,Ropa,María Torres,Este,Tienda,25,3,75,0,10
+1148,2024-01-19,Balón de fútbol,Deportes,Luis Mendoza,Oeste,Online,35,4,130,10,15
+1149,2024-03-18,Bicicleta,Deportes,José Martínez,Sur,Tienda,300,2,585,15,200
+1150,2024-05-26,Balón de fútbol,Deportes,Laura Gómez,Centro,Tienda,35,3,85,20,15
+1151,2024-03-11,Bicicleta,Deportes,Luis Mendoza,Norte,Tienda,300,1,280,20,200
+1152,2024-06-04,Audífonos,Electrónica,Diana Ramírez,Sur,Online,50,3,145,5,30
+1153,2024-06-09,Laptop HP,Electrónica,Luis Mendoza,Centro,Online,600,1,590,10,450
+1154,2024-02-03,Balón de fútbol,Deportes,Carlos Rivas,Oeste,Tienda,35,1,25,10,15
+1155,2024-02-03,Reloj Inteligente,Electrónica,José Martínez,Centro,Online,150,5,740,10,90
+1156,2024-05-03,Sandalias,Calzado,Luis Mendoza,Centro,Tienda,30,3,80,10,12
+1157,2024-02-27,Zapatos Nike,Calzado,Diana Ramírez,Norte,Online,120,4,460,20,65
+1158,2024-03-08,Reloj Inteligente,Electrónica,Laura Gómez,Este,Online,150,5,750,0,90
+1159,2024-06-12,Balón de fútbol,Deportes,Sofía López,Sur,Tienda,35,3,105,0,15
+1160,2024-06-05,Laptop HP,Electrónica,Diana Ramírez,Norte,Tienda,600,2,1200,0,450
+1161,2024-02-05,Balón de fútbol,Deportes,Luis Mendoza,Este,Online,35,1,35,0,15
+1162,2024-03-01,Bicicleta,Deportes,Diana Ramírez,Norte,Online,300,5,1495,5,200
+1163,2024-05-30,Pantalón Jean,Ropa,Diana Ramírez,Sur,Tienda,40,2,65,15,20
+1164,2024-03-12,Zapatos Nike,Calzado,Diana Ramírez,Oeste,Tienda,120,1,110,10,65
+1165,2024-04-02,Laptop HP,Electrónica,Diana Ramírez,Este,Online,600,1,590,10,450
+1166,2024-03-11,Sandalias,Calzado,Sofía López,Norte,Tienda,30,2,60,0,12
+1167,2024-01-13,Balón de fútbol,Deportes,Laura Gómez,Centro,Online,35,3,100,5,15
+1168,2024-05-30,Camiseta Roja,Ropa,María Torres,Norte,Online,25,2,45,5,10
+1169,2024-03-11,Reloj Inteligente,Electrónica,Andrés Pérez,Oeste,Online,150,2,295,5,90
+1170,2024-06-18,Sandalias,Calzado,Luis Mendoza,Centro,Online,30,1,25,5,12
+1171,2024-01-05,Audífonos,Electrónica,Sofía López,Centro,Tienda,50,2,90,10,30
+1172,2024-01-17,Audífonos,Electrónica,Andrés Pérez,Este,Online,50,4,185,15,30
+1173,2024-06-06,Reloj Inteligente,Electrónica,Laura Gómez,Este,Online,150,1,130,20,90
+1174,2024-05-02,Bicicleta,Deportes,Diana Ramírez,Norte,Online,300,4,1185,15,200
+1175,2024-01-21,Zapatos Nike,Calzado,Diana Ramírez,Este,Online,120,3,340,20,65
+1176,2024-06-08,Camiseta Roja,Ropa,Laura Gómez,Centro,Tienda,25,5,105,20,10
+1177,2024-04-26,Reloj Inteligente,Electrónica,José Martínez,Oeste,Tienda,150,5,730,20,90
+1178,2024-04-20,Pantalón Jean,Ropa,Laura Gómez,Norte,Online,40,4,155,5,20
+1179,2024-04-16,Pantalón Jean,Ropa,Sofía López,Este,Tienda,40,1,30,10,20
+1180,2024-02-09,Pantalón Jean,Ropa,Sofía López,Sur,Tienda,40,4,160,0,20
+1181,2024-01-25,Zapatos Nike,Calzado,Laura Gómez,Norte,Tienda,120,3,355,5,65
+1182,2024-06-20,Sandalias,Calzado,Carlos Rivas,Oeste,Tienda,30,1,15,15,12
+1183,2024-06-02,Reloj Inteligente,Electrónica,José Martínez,Norte,Tienda,150,3,440,10,90
+1184,2024-02-27,Zapatos Nike,Calzado,María Torres,Centro,Tienda,120,1,110,10,65
+1185,2024-05-26,Sandalias,Calzado,Sofía López,Norte,Tienda,30,2,45,15,12
+1186,2024-01-08,Sandalias,Calzado,Carlos Rivas,Oeste,Tienda,30,2,50,10,12
+1187,2024-02-16,Bicicleta,Deportes,Sofía López,Sur,Online,300,2,580,20,200
+1188,2024-01-24,Pantalón Jean,Ropa,Laura Gómez,Centro,Online,40,5,195,5,20
+1189,2024-02-10,Pantalón Jean,Ropa,José Martínez,Este,Tienda,40,3,110,10,20
+1190,2024-02-10,Reloj Inteligente,Electrónica,Laura Gómez,Norte,Online,150,5,750,0,90
+1191,2024-05-04,Zapatos Nike,Calzado,Luis Mendoza,Este,Tienda,120,5,585,15,65
+1192,2024-03-29,Pantalón Jean,Ropa,Luis Mendoza,Centro,Online,40,4,160,0,20
+1193,2024-01-12,Bicicleta,Deportes,Diana Ramírez,Oeste,Tienda,300,2,585,15,200
+1194,2024-02-24,Audífonos,Electrónica,Carlos Rivas,Centro,Tienda,50,2,90,10,30
+1195,2024-05-07,Bicicleta,Deportes,Sofía López,Norte,Online,300,4,1195,5,200
+1196,2024-05-08,Camiseta Roja,Ropa,José Martínez,Oeste,Online,25,5,115,10,10
+1197,2024-01-05,Zapatos Nike,Calzado,José Martínez,Norte,Tienda,120,4,480,0,65
+1198,2024-06-12,Reloj Inteligente,Electrónica,José Martínez,Oeste,Tienda,150,4,590,10,90
+1199,2024-02-13,Zapatos Nike,Calzado,José Martínez,Norte,Tienda,120,5,585,15,65
+1200,2024-03-03,Reloj Inteligente,Electrónica,Laura Gómez,Este,Online,150,4,580,20,90
